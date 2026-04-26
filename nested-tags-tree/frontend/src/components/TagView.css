@@ -1,0 +1,202 @@
+.tag-view {
+  margin: 10px 0;
+  border-left: 3px solid #3498db;
+  background: #f8f9fa;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.tag-view.tag-depth-0 {
+  border-left: 4px solid #2c3e50;
+  background: white;
+  margin: 0;
+  padding: 15px;
+}
+
+.tag-view.tag-depth-1 {
+  border-left-color: #3498db;
+}
+
+.tag-view.tag-depth-2 {
+  border-left-color: #9b59b6;
+}
+
+.tag-view.tag-depth-3 {
+  border-left-color: #e67e22;
+}
+
+.tag-view.tag-depth-4 {
+  border-left-color: #16a085;
+}
+
+.tag-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.collapse-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  color: #2c3e50;
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.collapse-btn:hover {
+  background-color: rgba(52, 152, 219, 0.2);
+  border-radius: 3px;
+}
+
+.tag-name {
+  margin: 0;
+  font-size: 16px;
+  color: #2980b9;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.tag-name:hover {
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+.tag-name-input {
+  flex: 1;
+  padding: 5px 10px;
+  border: 2px solid #3498db;
+  border-radius: 3px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tag-name-input:focus {
+  outline: none;
+  border-color: #2980b9;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.add-child-btn {
+  padding: 6px 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.add-child-btn:hover {
+  background-color: #229954;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(39, 174, 96, 0.3);
+}
+
+.tag-content {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.tag-data-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 15px;
+  background: white;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ecf0f1;
+}
+
+.tag-data-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #7f8c8d;
+  text-transform: uppercase;
+}
+
+.tag-data-input {
+  padding: 8px 10px;
+  border: 1px solid #bdc3c7;
+  border-radius: 3px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.tag-data-input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.2);
+}
+
+.tag-children {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.child-wrapper {
+  position: relative;
+}
+
+.delete-child-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  opacity: 0;
+}
+
+.child-wrapper:hover .delete-child-btn {
+  opacity: 1;
+}
+
+.delete-child-btn:hover {
+  background-color: #c0392b;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .tag-header {
+    flex-wrap: wrap;
+  }
+
+  .tag-name {
+    font-size: 14px;
+  }
+
+  .add-child-btn {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .tag-content {
+    margin-left: 20px;
+  }
+}
